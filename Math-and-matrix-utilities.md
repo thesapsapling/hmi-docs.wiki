@@ -4,37 +4,37 @@
 Mathematical constant PI (3.1415927...)
 
 #### `M:scale(matrices, x, y, z)`
-Scales the current matrix by the given X, Y, and Z factors
+Scales the current hand/item by the given X, Y, and Z factors
 
 #### `M:moveX(matrices, amount)`
-Translates the matrix along the X axis by the given amount
+Moves the hand/item along the X axis by the given amount
 
 #### `M:moveY(matrices, amount)`
-Translates the matrix along the Y axis by the given amount
+Moves the hand/item along the Y axis by the given amount
 
 #### `M:moveZ(matrices, amount)`
-Translates the matrix along the Z axis by the given amount
+Moves the hand/item along the Z axis by the given amount
 
 #### `M:translate(matrices, x, y, z)`
-Translates the matrix by the given X, Y, and Z values
+Moves the hand/item by the given X, Y, and Z values
 
 #### `M:rotateX(matrices, amount)`
-Rotates the matrix around the X axis by the given degrees
+Rotates the hand/item around the X axis by the given degrees
 
 #### `M:rotateY(matrices, amount)`
-Rotates the matrix around the Y axis by the given degrees
+Rotates the hand/item around the Y axis by the given degrees
 
 #### `M:rotateZ(matrices, amount)`
-Rotates the matrix around the Z axis by the given degrees
+Rotates the hand/item around the Z axis by the given degrees
 
 #### `M:rotateX(matrices, amount, x, y, z)`
-Rotates the matrix around the X axis by the given degrees using the specified pivot point
+Rotates the hand/item around the X axis by the given degrees using the specified pivot point
 
 #### `M:rotateY(matrices, amount, x, y, z)`
-Rotates the matrix around the Y axis by the given degrees using the specified pivot point
+Rotates the hand/item around the Y axis by the given degrees using the specified pivot point
 
 #### `M:rotateZ(matrices, amount, x, y, z)`
-Rotates the matrix around the Z axis by the given degrees using the specified pivot point
+Rotates the hand/item around the Z axis by the given degrees using the specified pivot point
 
 #### `M:sin(a)`
 Returns the sine of the given angle (in radians)
@@ -64,4 +64,4 @@ Returns the smallest integer greater than or equal to the value
 Rounds the value to the nearest integer
 
 #### `M:shear(matrices, shearX, shearY, shearZ)`
-Applies a shear transformation to the current matrix using the given X, Y, and Z shear factors
+Applies a shear transformation to the current hand/item using the given X, Y, and Z shear factors
