@@ -49,6 +49,8 @@ HMI provides a context that stores predetermined variables.\
 | Name                          | Type    | Explanation                                                                                                 |
 |-------------------------------|---------|-------------------------------------------------------------------------------------------------------------|
 | context.deltaTime             | float   | Stores time since last frame                                                                                |
+| context.bl                    | boolean | True if current hand being rendered is right (not main) false if it's left (not off)                        |
+| context.mainHand              | float   | True if current hand being rendered is main hand false if it's off hand                                     |
 | context.swingProgress         | float   | Stores current progress of vanilla swing animation                                                          |
 | context.equipProgress         | float   | Stores current cooldown of your weapon                                                                      |
 | context.mainHandSwitchEvent   | boolean | True if player has switched their main hand to a different item                                             |
@@ -59,3 +61,4 @@ HMI provides a context that stores predetermined variables.\
 | context.swingOHand            | boolean | Alternates from true/false each time a player swings his off arm                                            |
 | context.interact              | boolean | True if a player is currently interacting with something in current frame (chest, door, block placing etc.) |
 | context.blockBreaking         | boolean | True if a player is currently breaking a block                                                              |
+| context.hand                  | Hand    |                                                                                                             |
