@@ -3,12 +3,6 @@
 #### `M.PI`
 Mathematical constant PI (3.1415927...)
 
-#### `M:push(matrices)`
-Pushes the current matrix state onto the stack
-
-#### `M:pop(matrices)`
-Pops the last matrix state from the stack
-
 #### `M:scale(matrices, x, y, z)`
 Scales the current matrix by the given X, Y, and Z factors
 
