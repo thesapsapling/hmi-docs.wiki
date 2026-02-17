@@ -46,19 +46,22 @@ This also means you could import default HMI pack variables or import variables 
 HMI provides a context that stores predetermined variables.\
 
 ### Context variables list
-| Name                          | Type    | Explanation                                                                                                 |
-|-------------------------------|---------|-------------------------------------------------------------------------------------------------------------|
-| context.deltaTime             | float   | Stores time since last frame                                                                                |
-| context.bl                    | boolean | True if current hand being rendered is right (not main) false if it's left (not off)                        |
-| context.mainHand              | float   | True if current hand being rendered is main hand false if it's off hand                                     |
-| context.swingProgress         | float   | Stores current progress of vanilla swing animation                                                          |
-| context.equipProgress         | float   | Stores current cooldown of your weapon                                                                      |
-| context.mainHandSwitchEvent   | boolean | True if player has switched their main hand to a different item                                             |
-| context.offHandSwitchEvent    | boolean | True if player has switched their off hand to a different item                                              |
-| context.mainHandSwingProgress | float   | Stores current progress of vanilla swing animation for main hand                                            |
-| context.offHandSwingProgress  | float   | Stores current progress of vanilla swing animation for off hand                                             |
-| context.swingMHand            | boolean | Alternates from true/false each time a player swings his main arm                                           |
-| context.swingOHand            | boolean | Alternates from true/false each time a player swings his off arm                                            |
-| context.interact              | boolean | True if a player is currently interacting with something in current frame (chest, door, block placing etc.) |
-| context.blockBreaking         | boolean | True if a player is currently breaking a block                                                              |
-| context.hand                  | Hand    |                                                                                                             |
+|                               | Type         | Explanation                                                                                                 |
+|-------------------------------|--------------|-------------------------------------------------------------------------------------------------------------|
+| context.deltaTime             | float        | Stores time since last frame                                                                                |
+| context.bl                    | boolean      | True if current hand being rendered is right (not main) false if it's left (not off)                        |
+| context.mainHand              | float        | True if current hand being rendered is main hand false if it's off hand                                     |
+| context.swingProgress         | float        | Stores current progress of vanilla swing animation                                                          |
+| context.equipProgress         | float        | Stores current cooldown of your weapon                                                                      |
+| context.mainHandSwitchEvent   | boolean      | True if player has switched their main hand to a different item                                             |
+| context.offHandSwitchEvent    | boolean      | True if player has switched their off hand to a different item                                              |
+| context.mainHandSwingProgress | float        | Stores current progress of vanilla swing animation for main hand                                            |
+| context.offHandSwingProgress  | float        | Stores current progress of vanilla swing animation for off hand                                             |
+| context.swingMHand            | boolean      | Alternates from true/false each time a player swings his main arm                                           |
+| context.swingOHand            | boolean      | Alternates from true/false each time a player swings his off arm                                            |
+| context.interact              | boolean      | True if a player is currently interacting with something in current frame (chest, door, block placing etc.) |
+| context.blockBreaking         | boolean      | True if a player is currently breaking a block                                                              |
+| context.hand                  | Hand         | Stores a player hand object to use in functions                                                             |
+| context.item                  | ItemStack    | Stores a current item being rendered to use in functions                                                    |
+| context.player                | PlayerEntity | Stores a player entity to use in functions                                                                  |
+| context.matrices              | MatrixStack  | Stores a current position matrix to move and rotate items around                                            |
