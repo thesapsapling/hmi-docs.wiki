@@ -6,16 +6,16 @@
 [scriptstructure]: https://github.com/thesapsapling/hmi-docs/wiki/2.-Script-structure
 
 # Scripting utilities
-* [Player methods][player]
-* [Math and matrix utilities][mutils]
-* [Item utilities][iutils]
-* [Easings][eutils]
-* [Sound utilities][sutils]
-* [Item registry][ireg]
-* [Tags registry][treg]
-* [Camera utilities][cutils]
-* [Debugging utilities][dutils]
-* [Key bindings][kbd]
+### [Player methods][player]
+### [Math and matrix utilities][mutils]
+### [Item utilities][iutils]
+### [Easings][eutils]
+### [Sound utilities][sutils]
+### [Item registry][ireg]
+### [Tags registry][treg]
+### [Camera utilities][cutils]
+### [Debugging utilities][dutils]
+### [Key bindings][kbd]
 
 [player]: https://github.com/thesapsapling/hmi-docs/wiki/3.-Player-methods
 [mutils]: https://github.com/thesapsapling/hmi-docs/wiki/4.-Math-and-matrix-utilities
@@ -29,6 +29,6 @@
 [kbd]: https://github.com/thesapsapling/hmi-docs/wiki/Key-bindings
 
 # Item model animation
-* [Item model basics][ibasic]
+### [Item model basics][ibasic]
 
 [ibasic]: https://github.com/thesapsapling/hmi-docs/wiki/Item-model-basics
