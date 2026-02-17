@@ -24,3 +24,20 @@ print("Global: " + gvar) -- Will increase it's value by 0.1 each frame
 print("Local: " + lvar) -- Will always result into 0.1
 ```
 As you can see variables defined with `global.varname = default_value;`  can store their value for the next frame while `local` vars only exist during the frame
+
+# Variable reusage
+Global variables are reusable across different files\
+`hand_pose.lua`
+```lua
+global.variable = 0;
+
+variable = variable + 0.1 * context.deltaTime
+```
+`item_pose.lua`
+```lua
+global.variable = 0;
+
+print(variable) -- this will output the value from hand_pose.lua
+```
+
+This also means you could import default HMI pack variables or import variables from other packs to make them compatible
