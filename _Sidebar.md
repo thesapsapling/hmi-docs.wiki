@@ -29,3 +29,6 @@
 [kbd]: https://github.com/thesapsapling/hmi-docs/wiki/Key-bindings
 
 # Item model animation
+* [Item model basics][ibasic]
+
+[ibasic]: https://github.com/thesapsapling/hmi-docs/wiki/Item-model-basics
