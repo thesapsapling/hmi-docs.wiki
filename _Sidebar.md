@@ -31,6 +31,8 @@
 # Item model animation
 ### [Item model basics][ibasic]
 ### [Data class][dat]
+### [Animator][anm]
 
 [ibasic]: https://github.com/thesapsapling/hmi-docs/wiki/Item-model-basics
 [dat]: https://github.com/thesapsapling/hmi-docs/wiki/Data-class
+[anm]: https://github.com/thesapsapling/hmi-docs/wiki/Animator/_edit
