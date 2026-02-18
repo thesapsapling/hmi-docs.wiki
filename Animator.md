@@ -33,5 +33,3 @@ Rotates all quads within the given index range around the Z axis by the specifie
 
 #### `animator:scale(indexStart, indexEnd, x, y, z)`
 Scales all quads within the given index range using the specified X, Y, and Z scale factors
-
-Clears all queued poses from the animator
