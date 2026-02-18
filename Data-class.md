@@ -24,7 +24,9 @@ For models HMI uses `data` variable instead of early described [context][ctx]
 | data.player                | PlayerEntity | Stores a player entity to use in functions                                                                  |
 | data.matrices              | MatrixStack  | Stores a current position matrix to move and rotate items around                                            |
 
+# Script structure
 
+Overall structure like global variables and importing variables from other files remains the same for model parts. It's only context/data that differs
 
 
 
