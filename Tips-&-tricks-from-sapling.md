@@ -1,6 +1,8 @@
 # Tips & tricks
 
-Here i just stacked all of the tips and tricks i use to code with HMI API
+Here i will post some of my tips and tricks i use
+
+If you only see one or two tips, don't worry this list will expand or you can suggest me to explain how to do some more stuff
 
 ## Item usage detection
 
